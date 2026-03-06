@@ -1,0 +1,74 @@
+%% -----------------------------------
+%% Annual Report 2023
+%% @author: Rui Zhu
+%% @create_time: 2023-12-14
+%% -----------------------------------
+
+\documentclass[modern]{aastex631}
+% favorite style: twocolumn, preprint, modern, other 6 styles see original template in detail.
+
+\newcommand{\vdag}{(v)^\dagger}
+\newcommand\aastex{AAS\TeX}
+\newcommand\latex{La\TeX}
+
+\shorttitle{Ph.D. Annual Report 2023}
+\shortauthors{Rui Zhu}
+
+\graphicspath{{./}{figures/}}
+
+%% ^ ===========================================================================
+\begin{document}
+%% ^ ---------- Title and authors ----------
+\title{Your Title}
+
+\author[0000-0002-0792-2353]{Rui Zhu}
+\affiliation{Department of Astronomy, School of Physics, Peking University}
+\affiliation{Kavli Institute for Astronomy and Astrophysics, Peking University}
+\email{rui@stu.pku.edu.cn}
+
+\collaboration{3}{(Supervised by)}
+
+\author{xxx}
+\affiliation{Department of Astronomy, School of Physics, Peking University}
+\affiliation{Kavli Institute for Astronomy and Astrophysics, Peking University}
+
+\author{xxx}
+\affiliation{Department of Astronomy, School of Physics, Peking University}
+\affiliation{Kavli Institute for Astronomy and Astrophysics, Peking University}
+
+\author{xxx}
+\affiliation{Department of Astronomy, School of Physics, Peking University}
+\affiliation{Kavli Institute for Astronomy and Astrophysics, Peking University}
+
+%% ^ ===========================================================================
+%% ^ ---------- Abstract and keywords -----------
+\begin{abstract}
+This is an abstract.
+\end{abstract}
+
+%% https://astrothesaurus.org
+\keywords{Quasars --- Surveys --- Multi-band photometry --- Slitless spectroscopy}
+
+
+%% ^ ---------- Contents ----------
+\tableofcontents
+\clearpage
+
+
+%% ^ ===========================================================================
+%% ^ ---------- Sec: 1 ----------
+\section{Introduction}
+This is an example of \citep{2019ApJ...880...57M}.
+This is an example of \citealp{2017PASP..129a5004M}.
+
+%% ^ ===========================================================================
+%% ^ ---------- Sec: 2 ----------
+\section{Observations and Data Reduction}
+TBD
+
+%% ^ ===========================================================================
+%% ^ ---------- 参考文献 ----------
+\bibliography{export-bibtex}{}
+\bibliographystyle{aasjournal}
+
+\end{document}
